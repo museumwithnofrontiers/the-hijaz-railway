@@ -4,13 +4,12 @@ import manifest from '@museumwnf/the-hijaz-railway-data'
 import partnerNames from '@museumwnf/the-hijaz-railway-data/translations/partners.en.json'
 import dynastyNames from '@museumwnf/the-hijaz-railway-data/translations/dynasties.en.json'
 import ownTexts from '../locales/en.json'
-import config, { noticeProjects } from '../src/dataset.config.js'
+import config from '../src/dataset.config.js'
 
 // The exhibition family's smoke test, run against this exhibition's own
 // package (@museumwnf/viewer-layout/dxa/testing).
 describeExhibitionSmoke({
   config,
-  noticeProjects,
   sharedTexts,
   ownTexts,
   manifest,
